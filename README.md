@@ -48,6 +48,16 @@ The audio interpolation reaches 0%. You are now hearing your 100% unaltered actu
 * *Error*: `AttributeError: module 'numpy' has no attribute 'frombuffer'**`
 * *Fix:* Some newer versions of NumPy (2.x) might conflict with the `sounddevice` C-API. Downgrade NumPy by running: `pip install "numpy<2"`
 
-
-* **Audio Stuttering or No Sound:**
+**Audio Stuttering or No Sound:**
 * *Fix:* The `BLOCK_SIZE` in the script is set to `2048` to balance low latency (~46ms) and CPU load. If your audio stutters, try increasing it to `4096`.
+
+## 5. Fast Setup with `uv` & `pyproject.toml` (Modern Approach)
+This project uses `pyproject.toml` for modern dependency management. If you use [uv](https://github.com/astral-sh/uv), setting up and running the project takes only two commands:
+
+```bash
+# 1. Install dependencies (this automatically sets up the environment based on pyproject.toml)
+uv add "numpy<2" sounddevice pedalboard
+
+# 2. Run the prototype (no need to manually activate the virtual environment)
+uv run gvaf_prototype.py
+```

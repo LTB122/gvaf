@@ -1,0 +1,11 @@
+[project]
+name = "gvaf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy<2",
+    "pedalboard>=0.9.24",
+    "sounddevice>=0.5.5",
+]
