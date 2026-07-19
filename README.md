@@ -4,11 +4,6 @@ This repository contains a real-time audio processing prototype for the **Gradua
 
 The system demonstrates a novel Human-Computer Interaction (HCI) protocol designed to improve self-voice acceptance and reduce public speaking anxiety. It provides users with immediate auditory feedback, starting with a confidence-enhancing "Target Voice" and imperceptibly morphing back to their unaltered "Actual Voice".
 
-## ⚠️ CRITICAL WARNING: HEADPHONES REQUIRED
-
-**You MUST wear closed-back headphones or earphones before running this script.**
-If you run this script using external speakers, the microphone will immediately pick up the output sound, creating a severe acoustic feedback loop (loud screeching noise) that could damage your speakers or hearing.
-
 ## 1. Prerequisites
 
 Ensure you have **Python 3.7+** installed on your system.
@@ -45,7 +40,7 @@ The audio interpolation reaches 0%. You are now hearing your 100% unaltered actu
 
 ## 4. Troubleshooting
 
-* *Error*: `AttributeError: module 'numpy' has no attribute 'frombuffer'**`
+* *Error*: `AttributeError: module 'numpy' has no attribute 'frombuffer'`
 * *Fix:* Some newer versions of NumPy (2.x) might conflict with the `sounddevice` C-API. Downgrade NumPy by running: `pip install "numpy<2"`
 
 **Audio Stuttering or No Sound:**
